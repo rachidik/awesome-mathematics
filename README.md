@@ -1,2 +1,3 @@
-# awesome-mathematics
-A curated hub of applied mathematics, computational algorithms, formulas, and study guides for developers and computer science students. Covers linear algebra, calculus, discrete math (logic, graph theory, combinatorics, cryptography), and numerical methods with practical code implementations.
+Awesome Mathematics is a structured, curated repository of mathematical resources, algorithms, formulas, and study guides designed for developers, engineers, and computer science students.
+
+Bridging pure theory and practical software implementation, this hub covers core areas including Applied Mathematics, Computational Mathematics (numerical analysis and simulations), Linear Algebra, Calculus, and Discrete Mathematics (logic, graph theory, combinatorics, and cryptography). Whether you are looking for clear explanations or ready-to-use code implementations of mathematical equations, this repository serves as a comprehensive reference.
